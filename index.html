@@ -6,29 +6,30 @@
   <title>Thế Giới Di Động – Trang chủ (Redesign)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Montserrat+Alternates:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat+Alternates:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 <div class="page">
 
   <!-- Navigation -->
-  <header class="nav">
+  <header class="nav" data-nav>
     <nav class="nav__list" aria-label="Điều hướng chính">
       <a href="#" aria-label="Trang chủ"><img class="nav__logo" src="assets/logo.png" alt="Thế Giới Di Động" /></a>
-      <button class="nav__search" aria-label="Tìm kiếm"><img class="icon-24" src="assets/search.svg" alt="" /></button>
-      <a class="nav__link" href="#">Điện thoại</a>
-      <a class="nav__link" href="#">Laptop</a>
-      <a class="nav__link" href="#">Phụ kiện</a>
-      <a class="nav__link" href="#">Đồng hồ</a>
-      <a class="nav__link" href="#">Tablet</a>
-      <a class="nav__link" href="#">Màn hình &amp; Máy in</a>
-      <a class="nav__link" href="#">Dịch vụ</a>
-      <a class="nav__link" href="#">Hỗ trợ</a>
-      <a class="nav__action" href="#"><img class="icon-24" src="assets/bag.svg" alt="" />Giỏ hàng</a>
+      <button class="nav__search" data-panel="search" aria-expanded="false" aria-controls="nav-panel" aria-label="Tìm kiếm"><img class="icon-24" src="assets/search.svg" alt="" /></button>
+      <a class="nav__link" data-panel="mobile" aria-expanded="false" aria-controls="nav-panel" href="#">Điện thoại</a>
+      <a class="nav__link" data-panel="laptop" aria-expanded="false" aria-controls="nav-panel" href="#">Laptop</a>
+      <a class="nav__link" data-panel="accessories" aria-expanded="false" aria-controls="nav-panel" href="#">Phụ kiện</a>
+      <a class="nav__link" data-panel="watch" aria-expanded="false" aria-controls="nav-panel" href="#">Đồng hồ</a>
+      <a class="nav__link" data-panel="tablet" aria-expanded="false" aria-controls="nav-panel" href="#">Tablet</a>
+      <a class="nav__link" data-panel="screen" aria-expanded="false" aria-controls="nav-panel" href="#">Màn hình &amp; Máy in</a>
+      <a class="nav__link" data-panel="service" aria-expanded="false" aria-controls="nav-panel" href="#">Dịch vụ</a>
+      <a class="nav__link" data-panel="support" aria-expanded="false" aria-controls="nav-panel" href="#">Hỗ trợ</a>
+      <a class="nav__action nav__action--cart" href="#"><span class="nav__icon"><img class="icon-24" src="assets/bag.svg" alt="" /><span class="nav__badge" aria-label="1 sản phẩm">1</span></span>Giỏ hàng</a>
       <a class="nav__action" href="#"><img class="icon-24" src="assets/user.svg" alt="" />Đăng nhập</a>
       <button class="nav__action"><img class="icon-24" src="assets/location.svg" alt="" />Thêm vị trí</button>
     </nav>
+    <div class="nav__panel" id="nav-panel" data-nav-panel hidden></div>
   </header>
 
   <main>
@@ -274,6 +275,7 @@
   </div>
 </div>
 
+<script src="js/nav.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
