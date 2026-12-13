@@ -3,54 +3,277 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thế Giới Di Động – Redesign</title>
-  <style>
-    :root {
-      --brand-yellow: #ffd400;
-      --text: #222;
-      --muted: #666;
-      --bg: #f5f5f5;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    header {
-      background: var(--brand-yellow);
-      padding: 16px 24px;
-      font-weight: 700;
-      font-size: 1.25rem;
-    }
-    main {
-      flex: 1;
-      display: grid;
-      place-items: center;
-      padding: 48px 24px;
-      text-align: center;
-    }
-    main h1 { font-size: 2rem; margin-bottom: 12px; }
-    main p { color: var(--muted); max-width: 560px; line-height: 1.6; }
-    footer {
-      padding: 16px 24px;
-      text-align: center;
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-  </style>
+  <title>Thế Giới Di Động – Trang chủ (Redesign)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Montserrat+Alternates:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header>thegioididong.com</header>
+<div class="page">
+
+  <!-- Navigation -->
+  <header class="nav">
+    <nav class="nav__list" aria-label="Điều hướng chính">
+      <a href="#" aria-label="Trang chủ"><img class="nav__logo" src="assets/logo.png" alt="Thế Giới Di Động" /></a>
+      <button class="nav__search" aria-label="Tìm kiếm"><img class="icon-24" src="assets/search.svg" alt="" /></button>
+      <a class="nav__link" href="#">Điện thoại</a>
+      <a class="nav__link" href="#">Laptop</a>
+      <a class="nav__link" href="#">Phụ kiện</a>
+      <a class="nav__link" href="#">Đồng hồ</a>
+      <a class="nav__link" href="#">Tablet</a>
+      <a class="nav__link" href="#">Màn hình &amp; Máy in</a>
+      <a class="nav__link" href="#">Dịch vụ</a>
+      <a class="nav__link" href="#">Hỗ trợ</a>
+      <a class="nav__action" href="#"><img class="icon-24" src="assets/bag.svg" alt="" />Giỏ hàng</a>
+      <a class="nav__action" href="#"><img class="icon-24" src="assets/user.svg" alt="" />Đăng nhập</a>
+      <button class="nav__action"><img class="icon-24" src="assets/location.svg" alt="" />Thêm vị trí</button>
+    </nav>
+  </header>
+
   <main>
-    <div>
-      <h1>Redesign website Thế Giới Di Động</h1>
-      <p>Trang khởi đầu của dự án. Giao diện sẽ được dựng dần từ thiết kế Figma.</p>
-    </div>
+    <!-- Hero banner -->
+    <section class="hero" data-carousel aria-roledescription="carousel" aria-label="Khuyến mãi nổi bật">
+      <div class="hero__track" data-track>
+        <div class="hero__slide"><img class="cover" src="assets/hero-1.png" alt="National Day – Sale up to 25%" /></div>
+        <div class="hero__slide">
+          <div class="crop" style="inset:0"><img src="assets/hero-2.png" alt="Sự kiện Apple tháng 9" style="width:116.55%;height:116.53%;left:-8.26%;top:-8.28%" /></div>
+        </div>
+        <div class="hero__slide"><img class="cover" src="assets/hero-3.png" alt="Tech Titans Collection – Game on 35% off" /></div>
+        <div class="hero__slide"><img class="cover" src="assets/hero-4.png" alt="Khai trương cửa hàng Thế Giới Di Động" /></div>
+      </div>
+      <button class="arrow arrow--prev" data-prev aria-label="Banner trước">
+        <img class="arrow__default" src="assets/arrow-circle-right.svg" alt="" />
+        <img class="arrow__hover" src="assets/arrow-circle-right-hover.svg" alt="" />
+      </button>
+      <button class="arrow arrow--next" data-next aria-label="Banner tiếp theo">
+        <img class="arrow__default" src="assets/arrow-circle-right.svg" alt="" />
+        <img class="arrow__hover" src="assets/arrow-circle-right-hover.svg" alt="" />
+      </button>
+      <div class="hero__dots" data-dots></div>
+    </section>
+
+    <!-- Category -->
+    <section class="categories">
+      <h2 class="section-title">Mua sắm theo cách của bạn</h2>
+      <div class="categories__list">
+        <a class="category" href="#">
+          <div class="category__img">
+            <div class="crop" style="left:62.44px;top:5px;width:56.746px;height:115.026px"><img src="assets/cat-mobile.png" alt="" style="width:337.56%;height:100%;left:-47.31%;top:0" /></div>
+            <div class="crop" style="left:31px;top:20.34px;width:56.746px;height:115.026px"><img src="assets/cat-mobile.png" alt="" style="width:337.56%;height:100%;left:-191.1%;top:0" /></div>
+          </div>
+          <span class="category__name">Điện thoại</span>
+        </a>
+        <a class="category" href="#">
+          <div class="category__img">
+            <div class="crop" style="left:1px;top:22px;width:148.193px;height:96.537px"><img src="assets/cat-accessories.png" alt="" style="width:115.71%;height:100%;left:-7.86%;top:0" /></div>
+          </div>
+          <span class="category__name">Laptop</span>
+        </a>
+        <a class="category" href="#">
+          <div class="category__img">
+            <div class="crop" style="left:2.33px;top:17px;width:122.021px;height:95.382px"><img src="assets/cat-screen.png" alt="" style="width:154.93%;height:197.37%;left:-27.46%;top:-45.72%" /></div>
+            <div class="crop" style="left:88.6px;top:86.17px;width:61.126px;height:35.912px"><img class="cover" src="assets/cat-printer.png" alt="" /></div>
+          </div>
+          <span class="category__name">Màn hình</span>
+        </a>
+        <a class="category" href="#">
+          <div class="category__img">
+            <div class="crop" style="left:20.21px;top:13.21px;width:110.258px;height:112.694px"><img src="assets/cat-tablet.png" alt="" style="width:100%;height:115.69%;left:0;top:-15.68%" /></div>
+          </div>
+          <span class="category__name">Màn hình</span>
+        </a>
+        <a class="category" href="#">
+          <div class="category__img">
+            <div class="crop" style="left:6px;top:13px;width:138.852px;height:113.691px"><img src="assets/cat-watch.png" alt="" style="width:155.96%;height:100%;left:-27.98%;top:0" /></div>
+          </div>
+          <span class="category__name">Đồng hồ</span>
+        </a>
+        <a class="category" href="#">
+          <div class="category__img">
+            <div class="crop" style="left:1px;top:22px;width:148.193px;height:96.537px"><img src="assets/cat-accessories.png" alt="" style="width:115.71%;height:100%;left:-7.86%;top:0" /></div>
+          </div>
+          <span class="category__name">Phụ kiện</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Promotions -->
+    <section class="promos">
+      <h2 class="section-title">Các chương trình ưu đãi</h2>
+      <div class="promos__viewport">
+        <div class="promos__row" data-scroller>
+          <a class="event-card" href="#"><div class="event-card__img"><img class="cover" src="assets/event-razr.png" alt="Motorola razr fold" /></div></a>
+          <a class="event-card" href="#"><div class="event-card__img"><img src="assets/event-iphone.png" alt="iPhone 17" style="width:100%;height:120.92%;left:.08%;top:-14.33%" /></div></a>
+          <a class="event-card" href="#"><div class="event-card__img"><img class="cover" src="assets/event-dmx.png" alt="ASUS ROG – Dominate the arena" /></div></a>
+          <a class="event-card" href="#"><div class="event-card__img"><img class="cover" src="assets/event-backtoschool.png" alt="Back to school – Deal cực cool" /></div></a>
+          <a class="event-card" href="#"><div class="event-card__img"><img class="cover" src="assets/event-onlineonly.png" alt="Online only" /></div></a>
+        </div>
+        <button class="arrow arrow--next" data-scroll-next aria-label="Xem thêm ưu đãi">
+          <img class="arrow__default" src="assets/arrow-circle-right.svg" alt="" />
+          <img class="arrow__hover" src="assets/arrow-circle-right-hover.svg" alt="" />
+        </button>
+      </div>
+    </section>
+
+    <!-- Feature banner -->
+    <section class="feature">
+      <div class="feature__media"><img class="cover" src="assets/banner-video.png" alt="iPhone mới" /></div>
+      <a class="btn" href="#">Khám phá ngay</a>
+    </section>
+
+    <!-- Support -->
+    <section class="support">
+      <h2 class="section-title">Hỗ trợ tại đây</h2>
+      <div class="support__scroller">
+        <div class="support__row" data-support-row>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/award.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Tích điểm tặng quà VIP</p><p class="care-card__desc">Nhận điểm thưởng cho mỗi lần mua sắm</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/shield-tick.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Chính sách bảo hành</p><p class="care-card__desc">Dịch vụ chăm sóc bảo hành chính hãng</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/refresh-circle.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Chính sách đổi trả</p><p class="care-card__desc">Đổi trả sản phẩm bị lỗi trong vòng 7 ngày</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/wallet-2.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Mua trả chậm</p><p class="care-card__desc">Trả góp lãi suất 0%</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/car.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Chính sách giao hàng</p><p class="care-card__desc">Giao hàng tận nơi toàn quốc</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/global.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Hướng dẫn mua hàng online</p><p class="care-card__desc">Mua hàng trực tuyến trên website</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/note-2.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Nội quy cửa hàng</p><p class="care-card__desc">Tìm hiểu thêm nội quy các cửa hàng</p></div></a>
+          <a class="care-card" href="#"><img class="care-card__icon" src="assets/shield-cross.svg" alt="" /><div class="care-card__text"><p class="care-card__title">Cảnh báo giả mạo</p><p class="care-card__desc">Những chi tiết giả mạo thường thấy</p></div></a>
+        </div>
+        <div class="scrollbar" data-scrollbar aria-hidden="true">
+          <div class="scrollbar__track"></div>
+          <div class="scrollbar__thumb" data-thumb></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending -->
+    <section class="trending">
+      <h2 class="section-title">Liên kết đang trending</h2>
+      <div class="trending__rows">
+        <div class="trending__row">
+          <a class="tag" href="#">iphone 17</a><a class="tag" href="#">laptop</a><a class="tag" href="#">tai nghe</a><a class="tag" href="#">đồng hồ</a><a class="tag" href="#">pc</a><a class="tag" href="#">apple watch series 11</a><a class="tag" href="#">dell</a><a class="tag" href="#">điện thoại xiaomi</a><a class="tag" href="#">loa jbl</a>
+        </div>
+        <div class="trending__row">
+          <a class="tag" href="#">laptop gaming</a><a class="tag" href="#">ipad pro m5</a><a class="tag" href="#">msi katana 15</a><a class="tag" href="#">z fold 8</a><a class="tag" href="#">macbook neo 2026</a><a class="tag" href="#">macbook pro m5</a><a class="tag" href="#">iphone 16</a><a class="tag" href="#">galaxy watch 9</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>© 2026 – Dự án redesign</footer>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="breadcrumb">
+        <img class="breadcrumb__logo" src="assets/footer-logo.png" alt="" />
+        <img class="icon-24" src="assets/arrow-right.svg" alt="" />
+        <span class="breadcrumb__label">Trang chủ</span>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col">
+        <div class="footer__group">
+          <h3 class="footer__heading">Mua Sắm Và Tìm Hiểu</h3>
+          <a class="footer__link" href="#">Cửa Hàng</a>
+          <a class="footer__link" href="#">Laptop</a>
+          <a class="footer__link" href="#">Tablet</a>
+          <a class="footer__link" href="#">Điện thoại</a>
+          <a class="footer__link" href="#">Đồng hồ</a>
+          <a class="footer__link" href="#">Tai nghe</a>
+          <a class="footer__link" href="#">Phụ kiện</a>
+          <a class="footer__link" href="#">Thẻ Quà Tặng</a>
+        </div>
+        <div class="footer__group">
+          <h3 class="footer__heading">Hình Thức Thanh Toán</h3>
+          <a class="footer__link" href="#">Thẻ tín dụng</a>
+          <a class="footer__link" href="#">Apple Pay</a>
+          <a class="footer__link" href="#">Thẻ thẻ ngân hàng nội địa</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__group">
+          <h3 class="footer__heading">Tài Khoản</h3>
+          <a class="footer__link" href="#">Quản lý tài khoản thegioididong của bạn</a>
+          <a class="footer__link" href="#">Đơn hàng đã mua</a>
+          <a class="footer__link" href="#">Mã giảm giá của bạn</a>
+        </div>
+        <div class="footer__group">
+          <h3 class="footer__heading">Hỗ Trợ</h3>
+          <a class="footer__link" href="tel:1900232460">Gọi mua: <span class="hl">1900 232 460</span></a>
+          <a class="footer__link" href="tel:18001062">Khiếu nại: <span class="hl">1800 1062</span></a>
+          <a class="footer__link" href="tel:1900232464">Bảo hành: <span class="hl">1900 232 464</span></a>
+          <span class="footer__link">(8:00 - 21:30)</span>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__group">
+          <h3 class="footer__heading">Về Công Ty</h3>
+          <a class="footer__link" href="#">Giới thiệu công ty</a>
+          <a class="footer__link" href="#">Tuyển dụng</a>
+          <a class="footer__link" href="#">Gửi góp ý, khiếu nại</a>
+          <a class="footer__link" href="#">Tìm cửa hàng</a>
+        </div>
+        <div class="footer__group">
+          <h3 class="footer__heading">Thông Tin Khác</h3>
+          <a class="footer__link" href="#">Tích điểm quà tặng VIP</a>
+          <a class="footer__link" href="#">Lịch sử mua hàng</a>
+          <a class="footer__link" href="#">Bán hàng doanh nghiệp</a>
+          <a class="footer__link" href="#">Đăng ký bán hàng CTV chiết khấu cao</a>
+          <a class="footer__link" href="#">Tìm hiểu về mua trả chậm</a>
+          <a class="footer__link" href="#">Chính sách bảo hành</a>
+          <button class="footer__link footer__more">Xem thêm <img src="assets/arrow-down.svg" alt="" /></button>
+        </div>
+      </div>
+
+      <div class="footer__col footer__col--wide">
+        <div class="footer__group">
+          <h3 class="footer__heading">Website cùng tập đoàn</h3>
+          <div class="brand-grid">
+            <a class="brand" href="#" aria-label="TopZone"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:0;top:-241.67%" /></span></a>
+            <a class="brand" href="#" aria-label="Điện Máy Xanh"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:-106.25%;top:0" /></span></a>
+            <a class="brand" href="#" aria-label="Bách Hóa Xanh"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:-212.5%;top:0" /></span></a>
+            <a class="brand" href="#" aria-label="Nhà thuốc An Khang"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:-106.25%;top:-375%" /></span></a>
+            <a class="brand" href="#" aria-label="AVAKids"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:-212.5%;top:-120.83%" /></span></a>
+            <a class="brand" href="#" aria-label="Việc làm"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:-.13%;top:-499.56%" /></span></a>
+            <a class="brand" href="#" aria-label="Erablue"><span class="crop"><img src="assets/brands-sprite.png" alt="" style="width:312.5%;height:833.33%;left:-212.54%;top:-500.68%" /></span></a>
+            <a class="brand" href="#" aria-label="Thợ Điện Máy Xanh" style="width:79.688px"><img class="cover" src="assets/thodien.png" alt="" /></a>
+          </div>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><img class="icon-24" src="assets/facebook.svg" alt="" /></a>
+          <a href="#" aria-label="YouTube"><img class="icon-24" src="assets/youtube.svg" alt="" /></a>
+          <a href="#" aria-label="Zalo"><img class="icon-24" src="assets/zalo.svg" alt="" /></a>
+        </div>
+        <div class="certs">
+          <span class="cert" style="width:106.977px;height:40px"><span class="crop" style="inset:0"><img src="assets/bocongthuong.png" alt="Đã thông báo Bộ Công Thương" style="width:103.86%;height:100%;left:-3.88%;top:0" /></span></span>
+          <span class="cert" style="width:24px;height:24px"><span class="crop" style="inset:0"><img src="assets/icon-khieunai.png" alt="Khiếu nại" style="width:1200%;height:800%;left:-1001.16%;top:.84%" /></span></span>
+          <span class="cert" style="width:121px;height:24px"><img class="cover" src="assets/icon-dcma.png" alt="DMCA Protected" /></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__legal">
+        © 2026. Công Ty Cổ Phần Đầu Tư Điện Máy Xanh. GPDKKD: 0303217354 do sở KH &amp; ĐT TP.HCM cấp ngày 02/01/2007. GPMXH: 21/GP-BTTTT do Bộ Thông Tin và Truyền Thông cấp ngày 11/01/2021.<br />
+        Địa chỉ: 128 Trần Quang Khải, P.Tân Định, TP. Hồ Chí Minh. Địa chỉ liên hệ và gửi chứng từ: Lô T2-1.2, Đường D1, P.Tăng Nhơn Phú, TP.Hồ Chí Minh. Điện thoại: 028 38125960. Email: hotrotmdt@thegioididong.com. Chịu trách nhiệm nội dung: Huỳnh Văn Tốt. Đại diện ủy quyền giải quyết các vấn đề liên quan bảo vệ quyền lợi người tiêu dùng: Huỳnh Văn Tốt. Email: hotrotmdt@thegioididong.com. <a href="#">Xem chính sách sử dụng</a>
+      </p>
+    </div>
+  </footer>
+</div>
+
+<!-- Promo popup (opens after a delay, per the Figma prototype) -->
+<div class="popup" data-popup hidden role="dialog" aria-modal="true" aria-label="Sản phẩm mới ra mắt">
+  <div class="popup__body">
+    <div class="popup__card">
+      <div class="popup__media">
+        <img src="assets/popup.png" alt="" />
+        <p class="popup__title">SẢN PHẨM MỚI RA MẮT</p>
+      </div>
+      <a class="btn" href="#">Mua ngay</a>
+    </div>
+    <button class="popup__close" data-popup-close aria-label="Đóng"><img src="assets/close-circle.svg" alt="" /></button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
 </body>
 </html>
